@@ -13,3 +13,5 @@ https://matplotlib.org
 https://www.scipy.org
 
 https://pandas.pydata.org
+
+https://jupyter.org
