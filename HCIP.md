@@ -7,3 +7,4 @@ Create a functional map
 
 Create a repository
 
+Create a blog
