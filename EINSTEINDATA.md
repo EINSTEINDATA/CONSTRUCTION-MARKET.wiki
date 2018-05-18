@@ -1,3 +1,8 @@
+Wiki
+
+How to create a blog 
+
+
 CONSRUCTION MARKET DATASET & WEB SITES
 
 http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/manuf05-eng.htm
